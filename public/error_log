@@ -1,0 +1,2 @@
+[25-Feb-2026 05:40:04 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\StudentController::index() in /home/codelin1/subdomains/auth.codeliner.art/task/app/Http/Controllers/StudentController.php on line 17
+[25-Feb-2026 05:41:35 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\StudentController::index() in /home/codelin1/subdomains/auth.codeliner.art/task/app/Http/Controllers/StudentController.php on line 17
